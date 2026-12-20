@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Equipment>
+  <Armor id="armor_rags" name="Поношенный плащ пустоши" tier="1" defense="2" />
+  <Armor id="armor_plated" name="Плащ со стальными пластинами" tier="2" defense="6" />
+  <Armor id="armor_knight" name="Кираса Рыцаря Пустоши" tier="3" defense="12" />
+
+  <Backpack id="bag_small" name="Рваная сумка" tier="1" slots="10" />
+  <Backpack id="bag_reinforced" name="Укреплённый рюкзак рыцаря" tier="2" slots="18" />
+  <Backpack id="bag_expedition" name="Экспедиционный баул" tier="3" slots="28" />
+
+  <Weapon id="pistol_rusty" name="Ржавый пистолет" tier="1" damage="14" fireRate="0.40" />
+  <Weapon id="pistol_heavy" name="Тяжёлый пистолет" tier="2" damage="24" fireRate="0.32" />
+  <Weapon id="shotgun_pump" name="Помповый дробовик" tier="3" damage="48" fireRate="0.75" />
+  <Weapon id="rifle_m16" name="Винтовка M16" tier="4" damage="28" fireRate="0.14" />
+</Equipment>

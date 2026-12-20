@@ -1,0 +1,444 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WastelandMap length="12000" groundY="520">
+  <Mountain x="45" />
+  <Mountain x="844" />
+  <Mountain x="1728" />
+  <Mountain x="2492" />
+  <Mountain x="3372" />
+  <Mountain x="4254" />
+  <Mountain x="5046" />
+  <Mountain x="5950" />
+  <Mountain x="6776" />
+  <Mountain x="7648" />
+  <Mountain x="8486" />
+  <Mountain x="9408" />
+  <Mountain x="10238" />
+  <Mountain x="11126" />
+  <Mountain x="11848" />
+  <WaterTower x="511" />
+  <Skyscraper x="1629" />
+  <WaterTower x="2804" />
+  <Skyscraper x="3944" />
+  <Skyscraper x="5086" />
+  <WaterTower x="6193" />
+  <Skyscraper x="7376" />
+  <WaterTower x="8463" />
+  <Skyscraper x="9622" />
+  <RadioTower x="10805" />
+  <Supermarket x="600" />
+  <House x="1480" />
+  <Ruin x="2360" />
+  <Supermarket x="3240" />
+  <House x="4120" />
+  <Supermarket x="5000" />
+  <Supermarket x="5880" />
+  <Supermarket x="6760" />
+  <Ruin x="7640" />
+  <GasStation x="8520" />
+  <Ruin x="9400" />
+  <Ruin x="10280" />
+  <Supermarket x="11160" />
+  <Bunker x="11680" />
+  <RoadSign x="287" />
+  <WreckedCar x="785" />
+  <DeadTree x="1205" />
+  <WreckedCar x="1694" />
+  <RoadSign x="2243" />
+  <RoadSign x="2649" />
+  <WreckedCar x="3216" />
+  <WreckedCar x="3715" />
+  <RadSign x="4123" />
+  <RadSign x="4598" />
+  <RoadSign x="5156" />
+  <RadSign x="5536" />
+  <WreckedCar x="6069" />
+  <DeadTree x="6578" />
+  <WreckedCar x="6993" />
+  <DeadTree x="7536" />
+  <WreckedCar x="8011" />
+  <RoadSign x="8475" />
+  <WreckedCar x="8961" />
+  <DeadTree x="9455" />
+  <WreckedCar x="9956" />
+  <DeadTree x="10339" />
+  <WreckedCar x="10849" />
+  <RadSign x="11365" />
+  <DryGrass x="76" />
+  <Pebble x="71" />
+  <ScrapPile x="86" />
+  <DryGrass x="250" />
+  <Pebble x="243" />
+  <ScrapPile x="239" />
+  <DryGrass x="378" />
+  <Pebble x="366" />
+  <DryGrass x="550" />
+  <Pebble x="515" />
+  <DryGrass x="680" />
+  <Pebble x="660" />
+  <DryGrass x="839" />
+  <Pebble x="807" />
+  <DryGrass x="971" />
+  <Pebble x="996" />
+  <DryGrass x="1107" />
+  <Pebble x="1149" />
+  <DryGrass x="1302" />
+  <Pebble x="1251" />
+  <DryGrass x="1416" />
+  <Pebble x="1407" />
+  <DryGrass x="1584" />
+  <Pebble x="1552" />
+  <DryGrass x="1711" />
+  <Pebble x="1740" />
+  <DryGrass x="1859" />
+  <Pebble x="1909" />
+  <ScrapPile x="1878" />
+  <DryGrass x="2026" />
+  <Pebble x="2057" />
+  <DryGrass x="2197" />
+  <Pebble x="2186" />
+  <DryGrass x="2351" />
+  <Pebble x="2346" />
+  <DryGrass x="2468" />
+  <Pebble x="2473" />
+  <DryGrass x="2634" />
+  <Pebble x="2623" />
+  <DryGrass x="2778" />
+  <Pebble x="2772" />
+  <DryGrass x="2940" />
+  <Pebble x="2927" />
+  <DryGrass x="3081" />
+  <Pebble x="3085" />
+  <DryGrass x="3236" />
+  <Pebble x="3230" />
+  <DryGrass x="3403" />
+  <Pebble x="3388" />
+  <DryGrass x="3553" />
+  <Pebble x="3517" />
+  <DryGrass x="3687" />
+  <Pebble x="3668" />
+  <DryGrass x="3848" />
+  <Pebble x="3813" />
+  <ScrapPile x="3835" />
+  <DryGrass x="3988" />
+  <Pebble x="4004" />
+  <DryGrass x="4136" />
+  <Pebble x="4145" />
+  <DryGrass x="4305" />
+  <Pebble x="4285" />
+  <DryGrass x="4432" />
+  <Pebble x="4448" />
+  <DryGrass x="4570" />
+  <Pebble x="4604" />
+  <DryGrass x="4741" />
+  <Pebble x="4759" />
+  <ScrapPile x="4715" />
+  <DryGrass x="4856" />
+  <Pebble x="4876" />
+  <ScrapPile x="4883" />
+  <DryGrass x="5012" />
+  <Pebble x="5004" />
+  <DryGrass x="5198" />
+  <Pebble x="5191" />
+  <DryGrass x="5325" />
+  <Pebble x="5310" />
+  <DryGrass x="5474" />
+  <Pebble x="5501" />
+  <DryGrass x="5630" />
+  <Pebble x="5630" />
+  <DryGrass x="5801" />
+  <Pebble x="5807" />
+  <DryGrass x="5950" />
+  <Pebble x="5952" />
+  <DryGrass x="6096" />
+  <Pebble x="6098" />
+  <DryGrass x="6245" />
+  <Pebble x="6256" />
+  <DryGrass x="6362" />
+  <Pebble x="6410" />
+  <DryGrass x="6513" />
+  <Pebble x="6522" />
+  <DryGrass x="6689" />
+  <Pebble x="6708" />
+  <DryGrass x="6822" />
+  <Pebble x="6848" />
+  <ScrapPile x="6816" />
+  <DryGrass x="6995" />
+  <Pebble x="6987" />
+  <DryGrass x="7145" />
+  <Pebble x="7145" />
+  <ScrapPile x="7134" />
+  <DryGrass x="7293" />
+  <Pebble x="7251" />
+  <DryGrass x="7451" />
+  <Pebble x="7403" />
+  <DryGrass x="7587" />
+  <Pebble x="7575" />
+  <DryGrass x="7746" />
+  <Pebble x="7713" />
+  <DryGrass x="7887" />
+  <Pebble x="7871" />
+  <DryGrass x="8021" />
+  <Pebble x="8020" />
+  <ScrapPile x="8022" />
+  <DryGrass x="8198" />
+  <Pebble x="8206" />
+  <DryGrass x="8308" />
+  <Pebble x="8358" />
+  <DryGrass x="8457" />
+  <Pebble x="8501" />
+  <DryGrass x="8649" />
+  <Pebble x="8652" />
+  <DryGrass x="8788" />
+  <Pebble x="8776" />
+  <DryGrass x="8940" />
+  <Pebble x="8957" />
+  <ScrapPile x="8941" />
+  <DryGrass x="9064" />
+  <Pebble x="9096" />
+  <DryGrass x="9255" />
+  <Pebble x="9255" />
+  <ScrapPile x="9214" />
+  <DryGrass x="9360" />
+  <Pebble x="9363" />
+  <DryGrass x="9516" />
+  <Pebble x="9506" />
+  <DryGrass x="9677" />
+  <Pebble x="9659" />
+  <DryGrass x="9832" />
+  <Pebble x="9844" />
+  <DryGrass x="9979" />
+  <Pebble x="9982" />
+  <DryGrass x="10128" />
+  <Pebble x="10155" />
+  <DryGrass x="10295" />
+  <Pebble x="10271" />
+  <DryGrass x="10426" />
+  <Pebble x="10402" />
+  <DryGrass x="10576" />
+  <Pebble x="10585" />
+  <DryGrass x="10730" />
+  <Pebble x="10710" />
+  <DryGrass x="10888" />
+  <Pebble x="10866" />
+  <ScrapPile x="10883" />
+  <DryGrass x="11019" />
+  <Pebble x="11025" />
+  <ScrapPile x="11015" />
+  <DryGrass x="11157" />
+  <Pebble x="11196" />
+  <DryGrass x="11340" />
+  <Pebble x="11322" />
+  <DryGrass x="11464" />
+  <Pebble x="11484" />
+  <ScrapPile x="11486" />
+  <DryGrass x="11614" />
+  <Pebble x="11614" />
+  <DryGrass x="11779" />
+  <Pebble x="11777" />
+  <Campfire x="700" />
+  <Campfire x="2600" />
+  <Campfire x="4800" />
+  <Campfire x="7100" />
+  <Campfire x="9400" />
+  <Campfire x="11300" />
+  <Crate x="2190">
+    <Drop id="worn_cloth" count="2" />
+    <Drop id="pistol_ammo" count="2" />
+  </Crate>
+  <Crate x="10437">
+    <Drop id="shotgun_ammo" count="5" />
+    <Drop id="shotgun_ammo" count="5" />
+  </Crate>
+  <Crate x="1171">
+    <Drop id="pistol_ammo" count="3" />
+    <Drop id="bandage" count="5" />
+  </Crate>
+  <Crate x="6647">
+    <Drop id="gun_parts" count="2" />
+    <Drop id="shotgun_ammo" count="4" />
+  </Crate>
+  <Crate x="8994">
+    <Drop id="bandage" count="2" />
+    <Drop id="rifle_ammo" count="2" />
+  </Crate>
+  <Crate x="7992">
+    <Drop id="rifle_ammo" count="3" />
+    <Drop id="scrap_metal" count="2" />
+  </Crate>
+  <Crate x="5962">
+    <Drop id="pistol_ammo" count="4" />
+    <Drop id="pistol_ammo" count="4" />
+  </Crate>
+  <Crate x="2810">
+    <Drop id="shotgun_ammo" count="2" />
+    <Drop id="worn_cloth" count="2" />
+  </Crate>
+  <Crate x="898">
+    <Drop id="shotgun_ammo" count="5" />
+    <Drop id="pistol_ammo" count="2" />
+  </Crate>
+  <Crate x="3665">
+    <Drop id="scrap_metal" count="3" />
+    <Drop id="gun_parts" count="3" />
+  </Crate>
+  <Crate x="11392">
+    <Drop id="shotgun_ammo" count="3" />
+    <Drop id="rifle_ammo" count="5" />
+  </Crate>
+  <Crate x="3509">
+    <Drop id="worn_cloth" count="5" />
+    <Drop id="worn_cloth" count="4" />
+  </Crate>
+  <Crate x="5597">
+    <Drop id="gun_parts" count="2" />
+    <Drop id="pistol_ammo" count="5" />
+  </Crate>
+  <Crate x="9153">
+    <Drop id="rifle_ammo" count="5" />
+    <Drop id="worn_cloth" count="3" />
+  </Crate>
+  <Crate x="4876">
+    <Drop id="gun_parts" count="4" />
+    <Drop id="bandage" count="5" />
+  </Crate>
+  <Crate x="3026">
+    <Drop id="gun_parts" count="3" />
+    <Drop id="rifle_ammo" count="5" />
+  </Crate>
+  <Crate x="1740">
+    <Drop id="bandage" count="2" />
+    <Drop id="rifle_ammo" count="2" />
+  </Crate>
+  <Crate x="4835">
+    <Drop id="gun_parts" count="4" />
+    <Drop id="gun_parts" count="5" />
+  </Crate>
+  <Crate x="2850">
+    <Drop id="worn_cloth" count="3" />
+    <Drop id="gun_parts" count="3" />
+  </Crate>
+  <Crate x="5628">
+    <Drop id="scrap_metal" count="5" />
+    <Drop id="bandage" count="3" />
+  </Crate>
+  <Crate x="6111">
+    <Drop id="rifle_ammo" count="2" />
+    <Drop id="scrap_metal" count="4" />
+  </Crate>
+  <Crate x="6953">
+    <Drop id="rifle_ammo" count="4" />
+    <Drop id="bandage" count="5" />
+  </Crate>
+  <Crate x="10039">
+    <Drop id="shotgun_ammo" count="2" />
+    <Drop id="gun_parts" count="4" />
+  </Crate>
+  <Crate x="7983">
+    <Drop id="worn_cloth" count="3" />
+    <Drop id="bandage" count="2" />
+  </Crate>
+  <Crate x="7968">
+    <Drop id="gun_parts" count="2" />
+    <Drop id="bandage" count="5" />
+  </Crate>
+  <Crate x="2713">
+    <Drop id="worn_cloth" count="2" />
+    <Drop id="bandage" count="3" />
+  </Crate>
+  <Crate x="6722">
+    <Drop id="pistol_ammo" count="5" />
+    <Drop id="bandage" count="4" />
+  </Crate>
+  <Crate x="10096">
+    <Drop id="worn_cloth" count="2" />
+    <Drop id="gun_parts" count="2" />
+  </Crate>
+  <Crate x="8660">
+    <Drop id="shotgun_ammo" count="5" />
+    <Drop id="gun_parts" count="5" />
+  </Crate>
+  <Crate x="8472">
+    <Drop id="bandage" count="4" />
+    <Drop id="bandage" count="3" />
+  </Crate>
+  <Crate x="4327">
+    <Drop id="gun_parts" count="5" />
+    <Drop id="worn_cloth" count="3" />
+  </Crate>
+  <Crate x="11132">
+    <Drop id="scrap_metal" count="5" />
+    <Drop id="scrap_metal" count="3" />
+  </Crate>
+  <Crate x="2905">
+    <Drop id="scrap_metal" count="3" />
+    <Drop id="worn_cloth" count="4" />
+  </Crate>
+  <Crate x="10612">
+    <Drop id="scrap_metal" count="3" />
+    <Drop id="scrap_metal" count="5" />
+  </Crate>
+  <Crate x="4227">
+    <Drop id="worn_cloth" count="3" />
+    <Drop id="rifle_ammo" count="4" />
+  </Crate>
+  <Crate x="9731">
+    <Drop id="bandage" count="2" />
+    <Drop id="rifle_ammo" count="5" />
+  </Crate>
+  <Crate x="3825">
+    <Drop id="scrap_metal" count="2" />
+    <Drop id="bandage" count="3" />
+  </Crate>
+  <Crate x="9320">
+    <Drop id="rifle_ammo" count="4" />
+    <Drop id="pistol_ammo" count="5" />
+  </Crate>
+  <Crate x="3437">
+    <Drop id="pistol_ammo" count="3" />
+    <Drop id="shotgun_ammo" count="4" />
+  </Crate>
+  <Crate x="7648">
+    <Drop id="scrap_metal" count="2" />
+    <Drop id="bandage" count="4" />
+  </Crate>
+  <Crate x="3533">
+    <Drop id="rifle_ammo" count="3" />
+    <Drop id="worn_cloth" count="2" />
+  </Crate>
+  <Crate x="6823">
+    <Drop id="worn_cloth" count="5" />
+    <Drop id="shotgun_ammo" count="2" />
+  </Crate>
+  <MutantSpawn id="wasteland_ghoul" spriteType="brute" x="8531" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="8551" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="3970" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="1398" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="brute" x="5732" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="3957" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="6051" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="2471" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="10724" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="4326" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="10270" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="brute" x="5022" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="11085" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="4765" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="11112" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="3940" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="brute" x="3914" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="2149" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="4902" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="brute" x="4932" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="9850" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="6601" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="11567" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="3065" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="7108" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="2844" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="1492" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="1378" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="10660" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="brute" x="9843" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="brute" x="10193" />
+  <MutantSpawn id="wasteland_ghoul" spriteType="ghoul" x="10515" />
+</WastelandMap>

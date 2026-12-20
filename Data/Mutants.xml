@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mutants>
+  <Mutant id="wasteland_ghoul" name="Пепельный мутант" hp="40" damage="8" speed="85" lootTable="scrap_metal,worn_cloth,pistol_ammo,shotgun_ammo,rifle_ammo" />
+</Mutants>

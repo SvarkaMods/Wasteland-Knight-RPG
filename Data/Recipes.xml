@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Recipes>
+  <Recipe id="craft_armor_2" resultId="armor_plated" resultType="Armor" name="Броня с пластинами (Тир 2)">
+    <Ingredient itemId="scrap_metal" count="4" />
+    <Ingredient itemId="worn_cloth" count="2" />
+  </Recipe>
+  <Recipe id="craft_armor_3" resultId="armor_knight" resultType="Armor" name="Кираса Рыцаря (Тир 3)">
+    <Ingredient itemId="scrap_metal" count="8" />
+    <Ingredient itemId="gun_parts" count="3" />
+  </Recipe>
+  <Recipe id="craft_bag_2" resultId="bag_reinforced" resultType="Backpack" name="Укреплённый рюкзак (Тир 2)">
+    <Ingredient itemId="worn_cloth" count="5" />
+    <Ingredient itemId="scrap_metal" count="2" />
+  </Recipe>
+  <Recipe id="craft_pistol_2" resultId="pistol_heavy" resultType="Weapon" name="Тяжёлый пистолет (Тир 2)">
+    <Ingredient itemId="gun_parts" count="3" />
+    <Ingredient itemId="scrap_metal" count="3" />
+  </Recipe>
+  <Recipe id="craft_shotgun" resultId="shotgun_pump" resultType="Weapon" name="Собрать Дробовик (Тир 3)">
+    <Ingredient itemId="gun_parts" count="5" />
+    <Ingredient itemId="scrap_metal" count="5" />
+  </Recipe>
+  <Recipe id="craft_m16" resultId="rifle_m16" resultType="Weapon" name="Собрать Винтовку M16 (Тир 4)">
+    <Ingredient itemId="gun_parts" count="8" />
+    <Ingredient itemId="scrap_metal" count="7" />
+  </Recipe>
+  <Recipe id="craft_ammo_9mm" resultId="pistol_ammo" resultType="Item" name="Патроны 9мм (x15)">
+    <Ingredient itemId="scrap_metal" count="2" />
+  </Recipe>
+  <Recipe id="craft_ammo_12g" resultId="shotgun_ammo" resultType="Item" name="Картечь 12к (x8)">
+    <Ingredient itemId="scrap_metal" count="2" />
+  </Recipe>
+  <Recipe id="craft_ammo_556" resultId="rifle_ammo" resultType="Item" name="Патроны 5.56 M16 (x25)">
+    <Ingredient itemId="scrap_metal" count="3" />
+  </Recipe>
+</Recipes>

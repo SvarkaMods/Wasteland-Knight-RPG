@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item id="scrap_metal" name="Ржавый металлолом" type="Material" maxStack="50" />
+  <Item id="worn_cloth" name="Поношенная ткань" type="Material" maxStack="50" />
+  <Item id="gun_parts" name="Детали оружия" type="Material" maxStack="30" />
+  <Item id="pistol_ammo" name="Патроны 9мм" type="Ammo" maxStack="120" />
+  <Item id="shotgun_ammo" name="Картечь 12к" type="Ammo" maxStack="60" />
+  <Item id="rifle_ammo" name="Патроны 5.56 (M16)" type="Ammo" maxStack="150" />
+  <Item id="bandage" name="Грязный бинт" type="Consumable" heal="25" maxStack="15" />
+</Items>
